@@ -5,7 +5,7 @@ Saturday, Dec 19 2026 - All Day
 
 Westman Naturalists - Glenboro Christmas Bird Count
 
-Bird count season is around the corner! If you're intersted in the Glenboro Christmas bird count, contact [Carson Rogers](mailto:Rogers.carson5@gmail.com)
+If you're intersted in the Glenboro Christmas Bird Count, contact [Carson Rogers](mailto:rogers.carson5@gmail.com).
 
 **Participation**: 
 
@@ -19,7 +19,7 @@ Bird count season is around the corner! If you're intersted in the Glenboro Chri
 Sunday, Dec 20 2026 - 5:00 PM
 
 
-Westman Naturalists - Pot Luck
+Westman Naturalists - Bird Count Potluck
 
 We will be having a potluck supper following the Brandon Christmas Bird count at the Riverbank Discovery Centre from 5pm to about 8pm. Setup will begin at 4:30pm with the supper commencing at about 5:30pm. 
 
@@ -30,6 +30,22 @@ Please bring a dish to share and plates/bowl/utensils/mug if you can (we'll have
 Also we'll be having a **silent auction fundraiser** so if you have anything to donate to this, that'd be great! Consider old nature guides, bird seed, little pieces of art you may have made, a nature-related gift you may have spotted somewhere, etc.
 
 **Participation**: none
+
+
+
+
+-----------
+
+
+
+Monday, Dec 21 2026 - All Day
+
+
+Westman Naturalists - Cypress River Christmas Bird Count
+
+If you're intersted in the Cypress River Christmas Bird Count, contact [Ken De Smet](mailto:kdesmet@gmail.com).
+
+**Participation**: No sign up is required for this event, though there will be a waiver to sign.
 
 
 
