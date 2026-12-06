@@ -1,5 +1,21 @@
 
 
+Tuesday, Dec 15 2026 - All Day
+
+
+Westman Naturalists - Riding Mountain NP Christmas Bird Count
+
+If you're intersted in the Riding Mountain National Park Christmas Bird Count, send an email to [George](mailto:friends.rmnp@mymts.net) from Friends of Riding Mountain National Park.
+
+**Participation**: No sign up is required for this event, though there will be a waiver to sign.
+
+
+
+
+-----------
+
+
+
 Saturday, Dec 19 2026 - All Day
 
 
@@ -44,6 +60,22 @@ Monday, Dec 21 2026 - All Day
 Westman Naturalists - Cypress River Christmas Bird Count
 
 If you're intersted in the Cypress River Christmas Bird Count, contact [Ken De Smet](mailto:kdesmet@gmail.com).
+
+**Participation**: No sign up is required for this event, though there will be a waiver to sign.
+
+
+
+
+-----------
+
+
+
+Sunday, Dec 27 2026 - All Day
+
+
+Westman Naturalists - Minnedosa Christmas Bird Count
+
+If you're intersted in the Minnedosa Christmas Bird Count, send an email to [Erica Alex](mailto:egalex2002@icloud.com).
 
 **Participation**: No sign up is required for this event, though there will be a waiver to sign.
 
