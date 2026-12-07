@@ -7,7 +7,7 @@ Westman Naturalists - Riding Mountain NP Christmas Bird Count
 
 If you're intersted in the Riding Mountain National Park Christmas Bird Count, send an email to [George](mailto:friends.rmnp@mymts.net) from Friends of Riding Mountain National Park.
 
-**Participation**: No sign up is required for this event, though there will be a waiver to sign.
+**Participation**: Send an email to George!
 
 
 
@@ -23,7 +23,7 @@ Westman Naturalists - Glenboro Christmas Bird Count
 
 If you're intersted in the Glenboro Christmas Bird Count, contact [Carson Rogers](mailto:rogers.carson5@gmail.com).
 
-**Participation**: 
+**Participation**: Send an email to Carson!
 
 
 
@@ -45,7 +45,7 @@ Please bring a dish to share and plates/bowl/utensils/mug if you can (we'll have
 
 Also we'll be having a **silent auction fundraiser** so if you have anything to donate to this, that'd be great! Consider old nature guides, bird seed, little pieces of art you may have made, a nature-related gift you may have spotted somewhere, etc.
 
-**Participation**: none
+**Participation**: Everyone is welcome!
 
 
 
@@ -61,7 +61,7 @@ Westman Naturalists - Cypress River Christmas Bird Count
 
 If you're intersted in the Cypress River Christmas Bird Count, contact [Ken De Smet](mailto:kdesmet@gmail.com).
 
-**Participation**: No sign up is required for this event, though there will be a waiver to sign.
+**Participation**: Send an email to Ken!
 
 
 
@@ -77,7 +77,7 @@ Westman Naturalists - Minnedosa Christmas Bird Count
 
 If you're intersted in the Minnedosa Christmas Bird Count, send an email to [Erica Alex](mailto:egalex2002@icloud.com).
 
-**Participation**: No sign up is required for this event, though there will be a waiver to sign.
+**Participation**: Send an email to Erica!
 
 
 
