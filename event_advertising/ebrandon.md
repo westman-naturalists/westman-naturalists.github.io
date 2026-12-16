@@ -1,21 +1,5 @@
 
 
-Tuesday, Dec 15 2026 - All Day
-
-
-Westman Naturalists - Riding Mountain NP Christmas Bird Count
-
-If you're intersted in the Riding Mountain National Park Christmas Bird Count, send an email to [George](mailto:friends.rmnp@mymts.net) from Friends of Riding Mountain National Park.
-
-**Participation**: Send an email to George!
-
-
-
-
------------
-
-
-
 Saturday, Dec 19 2026 - All Day
 
 
