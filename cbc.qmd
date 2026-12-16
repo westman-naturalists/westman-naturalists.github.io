@@ -9,6 +9,9 @@ toc-title: Christmas Bird Counts
 
 There are two ways you can participate in a Christmas Bird Count, as a Field Counter or a Feeder Watcher (or both). Field Counters are grouped/partnered up and are assigned an area in or around the city and then walk or drive around counting any birds they spot. Feeder Watchers keep an eye out for birds visiting their feeders or backyard, marking down unique birds and counting flocks.
 
+We're also interested in birds you see a few days leading up to and after the counts!
+Find more info on count week data below.
+
 Interested in participating in 2026? Sign up for the upcoming [Brandon count](https://forms.gle/tZV46k9FXnpy9RFq7) on December 20th and the [Rivers count](https://forms.gle/7FoK9X9K6V2cQBBcA) on December 28th!
 
 ### Feeder Watchers
@@ -38,6 +41,19 @@ This is what we need you to keep track of while you're out in the field.
 If you are entering any rural or urban properties in your count area, **please ensure that you have permission from the landowner.**
 
 After compiling your results from the day, you can either call/email them in or wait for one of our volunteers to contact you.
+
+### Count Week
+
+If you see an unusual bird up to three days before or after the count, but not on
+the actual count date, we still want that data! Spotting a noteworthy bird before
+the count helps us keep an eye out for it on the actual count day, and reporting
+it afterwards may give us an additional species if it was missed during the count.
+
+As an example, if the count was on a Sunday and you only spotted a Northern Cardinal
+the Thursday, Friday, or Saturday before, or sometime after on Monday, Tuesday, or
+Wednesday, we'd like to know about it!
+
+Please send any count week sightings to [contact@westmannaturalists.ca](mailto:contact@westmannaturalists.ca).
 
 ## Latest Count Results
 
@@ -144,7 +160,7 @@ It was also a good day for mammals, with a group of North American River Otters 
 
 Visit [this page](cbc/past-counts.html) to check out previous records. Results from past counts will be added over time.
 
-Westman Naturalists has been organizing the Brandon count since 2019.
+Westman Naturalists has been organizing the Brandon count since 2019!
 
 ## Other Counts Around Westman {#othercounts}
 

@@ -1,9 +1,12 @@
 ---
 title: "CALENDARS"
 title-block-banner: images/headers/january.jpg
+toc: true
+toc-title: Calendars
 ---
 
-## Submit Your Photos for Our 2027 Calendar
+<!--
+## Submit Your Photos for Our 2028 Calendar
 
 We're making another calendar and we need your southwestern Manitoba nature photos!
 
@@ -23,15 +26,29 @@ Each photo in the calendar will be labelled with the species name (if it's an an
 
 Please try to submit photos from throughout the year. You probably have lots of photos from the spring and
 summer months, but last year we only had one photo submitted for November!
+-->
 
 ## Buy a Westman Naturalists Calendar
 
-Buying our calendar is a great way to support us (and makes for a ~~easy~~ great gift in December). Send us an email or ask a board member at a talk/outing about getting your hands on a neat little desk calendar.
+Buying our calendar is a great way to support us (and makes for a ~~easy~~ great
+gift in December). Send us an email or ask a board member at a talk/outing about
+getting your hands on a neat little desk calendar.
+
+Our 2027 calendars are available now! They are once again $10. Stop by our bird
+count potluck or a Thursday evening talk and grab one!
+
+This new calendar includes a little blurb for each photo. Check out October for
+a fun fact about chipmunk teeth!
+
+Thank you to Sherry, Kathryn, Kat, Gillian, Denice, Dan, Amanda, and Alex for all your photos!
 
 ![](images/dividers/dragonfly.jpg){.divimage fig-alt="Meadowhawk Dragonfly"}
 
-## Our First Calendar!
+## Our First Calendar
 
-Our 2026 calendar was a great success! We had eighteen photos from eight Westman Naturalists members
-to fill out the calendar.
+Our first calendar for 2026 was a great success! We had eighteen photos from eight
+Westman Naturalists members.
+
 Thank you to Alex, Amanda, Carson, Denice, Duane, Gillian, Kat, and Kathryn for your photos!
+
+![](images/calendar26.png)

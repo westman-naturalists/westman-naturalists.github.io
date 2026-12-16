@@ -2,7 +2,7 @@
 title: "MEMBERSHIP"
 title-block-banner: images/headers/marmot.jpg
 toc: true
-toc-title: Westman Naturalists Membership
+toc-title: Membership
 ---
 
 ```{r}

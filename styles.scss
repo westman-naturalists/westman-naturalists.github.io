@@ -4,6 +4,9 @@ $navbar-fg: #FFFFFF;
 $navbar-hl: #007C44; /*-- #f8C91c; --*/
 $link-color: #007C44;
 
+// #153F1C is "darkground green"
+// #007C44 is "newsletter green"
+
 $h1-font-size: 2.5em;
 $h2-font-size: 2.5em;
 $h3-font-size: 1.5em;
@@ -57,7 +60,8 @@ $h5-font-size: 1em;
 }
 
 .dropdown-item:hover {
-	background-color: #007C44;
+	background-color: #153F1C;
+	//background-color: #007C44;
 }
 
 #quarto-content > * {
@@ -94,8 +98,8 @@ h2 {
   margin-top: 5px;
   font-weight: bold;
 
-  /*color: #c49a00; original yellow*/
-  /*color: #26A576; newsletter green*/
+  //color: #c49a00; original yellow
+  //color: #26A576; newsletter green
 }
 
 h3 {

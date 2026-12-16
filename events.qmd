@@ -2,7 +2,7 @@
 title: "EVENTS"
 title-block-banner: images/headers/ruffed.jpg
 toc: true
-toc-title: Westman Naturalists Events
+toc-title: Events
 toc-depth: 4
 ---
 
