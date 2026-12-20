@@ -1,21 +1,5 @@
 
 
-Saturday, Dec 19 2026 - All Day
-
-
-Westman Naturalists - Glenboro Christmas Bird Count
-
-If you're intersted in the Glenboro Christmas Bird Count, contact [Carson Rogers](mailto:rogers.carson5@gmail.com).
-
-**Participation**: Send an email to Carson!
-
-
-
-
------------
-
-
-
 Sunday, Dec 20 2026 - 5:00 PM
 
 
