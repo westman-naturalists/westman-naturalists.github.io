@@ -1,21 +1,5 @@
 
 
-Monday, Dec 21 2026 - All Day
-
-
-Westman Naturalists - Cypress River Christmas Bird Count
-
-If you're intersted in the Cypress River Christmas Bird Count, contact [Ken De Smet](mailto:kdesmet@gmail.com).
-
-**Participation**: Send an email to Ken!
-
-
-
-
------------
-
-
-
 Sunday, Dec 27 2026 - All Day
 
 
