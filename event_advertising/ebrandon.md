@@ -1,21 +1,5 @@
 
 
-Sunday, Dec 27 2026 - All Day
-
-
-Westman Naturalists - Minnedosa Christmas Bird Count
-
-If you're intersted in the Minnedosa Christmas Bird Count, send an email to [Erica Alex](mailto:egalex2002@icloud.com).
-
-**Participation**: Send an email to Erica!
-
-
-
-
------------
-
-
-
 Thursday, Feb 11 2027 - 7:00 PM
 Brodie Building Rm 4-34, Brandon University & Online ([directions](https://westmannaturalists.ca/https://WestmanNaturalists.ca/talks.html))
 
