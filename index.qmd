@@ -43,7 +43,12 @@ See more upcoming and past events on our [events page](events.html).
 
 ## Christmas Bird Counts
 
+Thank you to everyone who signed up for the Brandon and Rivers counts! We'll be posting the results
+on our [Christmas Bird Counts page](cbc.html) once everything has been compiled.
+
+<!--
 Bird count season is around the corner! The [Brandon CBC](https://forms.gle/tZV46k9FXnpy9RFq7) is on Sunday, December 20th and the [Rivers CBC](https://forms.gle/7FoK9X9K6V2cQBBcA) will follow on December 28th. If you're interested in signing up or looking for more information, visit our [Christmas Bird Count page](cbc.html).
+-->
 
 <!--
 ## Annual General Meeting
